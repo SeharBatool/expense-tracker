@@ -1,0 +1,23 @@
+{
+  "name": "Vault Expense Tracker",
+  "short_name": "Vault",
+  "description": "Enterprise-grade financial security and expense tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0d0c",
+  "theme_color": "#10b981",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
